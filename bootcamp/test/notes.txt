@@ -1,4 +1,0 @@
-This is my first git.
-This is my second commit.`
-This is my third commit.
-Content in new branch.
